@@ -13,6 +13,5 @@ jobs:
         run: |
           echo "Hello World!",
       - name: Now it is
-        run: |
-          -d, --date=STRING
+        run: date
   
